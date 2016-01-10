@@ -1,0 +1,23 @@
+# Tutorials
+
+- http://www.jbrantly.com/typescript-and-webpack
+- http://fagner.co/2016/01/01/TypeScript-+-Webpack
+- http://www.thinkingincrowd.me/2016/01/02/Modulization-and-Bundling-with-TypeScript-and-Webpack-for-JS-Full-Stack-Project
+
+# Examples & Boilerplates
+
+### React
+
+- https://github.com/Microsoft/TypeScriptSamples/tree/master/es6-babel-react-flux-karma
+- https://github.com/jaysoo/todomvc-redux-react-typescript
+- https://github.com/keokilee/react-typescript-boilerplate
+- https://github.com/Keats/flow-typescript/tree/master/typescript
+- https://github.com/alexgorbatchev/gulp-typescript-webpack-react-hotreload
+
+### Angular
+
+- https://github.com/AngularClass/angular2-webpack-starter
+- https://github.com/alamgird/angular-next-starter-kit
+
+
+
