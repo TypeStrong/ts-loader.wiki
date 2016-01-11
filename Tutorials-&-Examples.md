@@ -18,6 +18,6 @@
 
 - https://github.com/AngularClass/angular2-webpack-starter
 - https://github.com/alamgird/angular-next-starter-kit
-
+- https://github.com/Brocco/angular2-start-template
 
 
