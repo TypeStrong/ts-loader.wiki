@@ -3,6 +3,7 @@
 - http://www.jbrantly.com/typescript-and-webpack
 - http://fagner.co/2016/01/01/TypeScript-+-Webpack
 - http://www.thinkingincrowd.me/2016/01/02/Modulization-and-Bundling-with-TypeScript-and-Webpack-for-JS-Full-Stack-Project
+- http://schempy.com/2016/01/19/angular2_webpack_typescript/
 
 # Examples & Boilerplates
 
