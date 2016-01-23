@@ -15,6 +15,7 @@
 - https://github.com/tomastrajan/react-typescript-webpack
 - https://github.com/Keats/flow-typescript/tree/master/typescript
 - https://github.com/alexgorbatchev/gulp-typescript-webpack-react-hotreload
+- https://github.com/tomitrescak/Meteor-Boilerplate-Webpack-Mantra-Typescript
 
 ### Angular
 
