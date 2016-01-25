@@ -23,6 +23,7 @@
 - https://github.com/AngularClass/angular2-webpack-starter
 - https://github.com/alamgird/angular-next-starter-kit
 - https://github.com/shprink/angular2-nobullshit-boilerplate
+- https://github.com/shprink/ionic-cross-platform-boilerplate
 - https://github.com/Brocco/angular2-start-template
 
 
