@@ -13,6 +13,7 @@
 - https://github.com/jaysoo/todomvc-redux-react-typescript
 - https://github.com/keokilee/react-typescript-boilerplate
 - https://github.com/tomastrajan/react-typescript-webpack
+- https://github.com/wmaurer/react-transform-boilerplate-ts
 - https://github.com/Keats/flow-typescript/tree/master/typescript
 - https://github.com/alexgorbatchev/gulp-typescript-webpack-react-hotreload
 - https://github.com/tomitrescak/Meteor-Boilerplate-Webpack-Mantra-Typescript
