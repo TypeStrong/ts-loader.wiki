@@ -4,6 +4,8 @@
 - http://fagner.co/2016/01/01/TypeScript-+-Webpack
 - http://www.thinkingincrowd.me/2016/01/02/Modulization-and-Bundling-with-TypeScript-and-Webpack-for-JS-Full-Stack-Project
 - http://schempy.com/2016/01/19/angular2_webpack_typescript/
+- https://basarat.gitbooks.io/typescript/content/docs/quick/browser.html
+- http://templecoding.com/blog/2016/02/02/how-to-setup-testing-using-typescript-mocha-chai-sinon-karma-and-webpack/
 
 # Examples & Boilerplates
 
