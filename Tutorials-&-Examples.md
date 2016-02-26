@@ -28,5 +28,5 @@
 - https://github.com/shprink/angular2-nobullshit-boilerplate
 - https://github.com/shprink/ionic-cross-platform-boilerplate
 - https://github.com/Brocco/angular2-start-template
-
+- https://github.com/paynoattn/angular-paynoattn
 
