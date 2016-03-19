@@ -6,6 +6,7 @@
 - http://schempy.com/2016/01/19/angular2_webpack_typescript/
 - https://basarat.gitbooks.io/typescript/content/docs/quick/browser.html
 - http://templecoding.com/blog/2016/02/02/how-to-setup-testing-using-typescript-mocha-chai-sinon-karma-and-webpack/
+- http://blog.johnnyreilly.com/2015/12/es6-typescript-babel-react-flux-karma.html
 
 # Examples & Boilerplates
 
