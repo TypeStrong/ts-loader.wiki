@@ -12,7 +12,7 @@
 
 ### React
 
-- https://github.com/Microsoft/TypeScriptSamples/tree/master/es6-babel-react-flux-karma
+- https://github.com/Microsoft/TypeScriptSamples/tree/master/react-flux-babel-karma
 - https://github.com/jaysoo/todomvc-redux-react-typescript
 - https://github.com/keokilee/react-typescript-boilerplate
 - https://github.com/pepaar/typescript-webpack-react-flux-boilerplate
